@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+
+import os
+import sys
+
+if not os.path.exists("README.md"):
+	print("README.md file doesn't exist!")
+	sys.exit(1)
+print("README.md file exists!")
